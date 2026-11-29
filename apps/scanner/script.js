@@ -345,7 +345,7 @@ function useCredit() {
 function checkCreditBeforeAnalysis() {
   let c = loadCredits();
   if (c <= 0) {
-    alert("Uw tegoed is opgebruikt.\n\nMail naar diabetesliga.middenlimburg@gmail.com voor hulp of meer informatie.");
+    alert("Uw tegoed is opgebruikt.\n\nMail naar info@diabeteshasselt.be voor hulp of meer informatie.");
     return false;
   }
   return true;

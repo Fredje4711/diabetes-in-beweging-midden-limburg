@@ -1,7 +1,7 @@
 {
-  "name": "Diabetes in Beweging – Midden-Limburg",
-  "short_name": "Diabetes in Beweging",
-  "description": "Informatie, activiteiten en ontmoeting voor mensen met diabetes in Midden-Limburg.",
+  "name": "Diabetes Hasselt",
+  "short_name": "Diabetes Hasselt",
+  "description": "Informatie, activiteiten en ontmoeting voor mensen met diabetes in Hasselt en omgeving.",
   "id": "./",
   "start_url": "./index.html",
   "scope": "./",

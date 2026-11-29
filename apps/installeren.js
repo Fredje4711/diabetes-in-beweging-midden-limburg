@@ -2,7 +2,7 @@
   const apps = {
     activiteiten: {
       name: 'Activiteiten-app',
-      description: 'Bekijk de activiteiten van Diabetes in Beweging in de extern gehoste Jotform-app.',
+      description: 'Bekijk de activiteiten van Diabetes Hasselt in de extern gehoste Jotform-app.',
       url: 'https://eu.jotform.com/nl/app/243115564264353'
     },
     scanner: {
@@ -26,7 +26,7 @@
       url: 'https://fredje4711.github.io/dlml/reisnoodhulp/'
     },
     website: {
-      name: 'Zet Diabetes in Beweging op uw gsm',
+      name: 'Zet Diabetes Hasselt op uw gsm',
       description: 'Plaats ons herkenbare pictogram tussen uw andere apps. Met één tik op dat pictogram opent u daarna onze website.',
       url: '../index.html'
     }
@@ -53,7 +53,7 @@
   const panels = document.querySelectorAll('[data-platform]');
   const userAgent = navigator.userAgent || '';
 
-  document.title = `${selectedApp.name} installeren | Diabetes in Beweging`;
+  document.title = `${selectedApp.name} installeren | Diabetes Hasselt`;
   if (nameElement) nameElement.textContent = selectedApp.name;
   if (descriptionElement) descriptionElement.textContent = selectedApp.description;
   if (launchButton) {
@@ -76,10 +76,10 @@
       desktopTitle.textContent = 'Ga verder op uw gsm';
     }
     if (desktopIntro) {
-      desktopIntro.textContent = 'Het pictogram van Diabetes in Beweging kan alleen via uw gsm tussen uw andere apps worden geplaatst.';
+      desktopIntro.textContent = 'Het pictogram van Diabetes Hasselt kan alleen via uw gsm tussen uw andere apps worden geplaatst.';
     }
     if (desktopStepOne) {
-      desktopStepOne.textContent = 'Open de website van Diabetes in Beweging op uw gsm.';
+      desktopStepOne.textContent = 'Open de website van Diabetes Hasselt op uw gsm.';
     }
     if (desktopStepTwo) {
       desktopStepTwo.innerHTML = 'Open het menu en kies <strong>Onze Diabetes-apps</strong>.';
