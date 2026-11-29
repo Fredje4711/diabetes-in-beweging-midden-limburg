@@ -1,11 +1,11 @@
-const CACHE_NAME = 'koolhydraten-duel-beweging-v4';
+const CACHE_NAME = 'koolhydraten-duel-hasselt-v5';
 const APP_FILES = [
   './',
   './index.html',
   './manifest.json',
   './icon-192x192.png',
   './icon-512x512.png',
-  '../../site/image/nieuwe-vzw/Rond%20logo%20VZW.png'
+  '../../icon-192x192.png'
 ];
 
 self.addEventListener('install', (event) => {

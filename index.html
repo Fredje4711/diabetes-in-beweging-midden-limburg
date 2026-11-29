@@ -9,7 +9,7 @@
   <link rel="apple-touch-icon" href="icon-192x192.png">
   <link rel="manifest" href="site.webmanifest">
   <meta name="theme-color" content="#23a9e4">
-  <link rel="stylesheet" href="site/css/main.css?v=20261129-hasselt">
+  <link rel="stylesheet" href="site/css/main.css?v=20261129-performance">
   <link rel="canonical" href="https://fredje4711.github.io/diabetes-in-beweging-midden-limburg/">
   <meta property="og:type" content="website">
   <meta property="og:locale" content="nl_BE">
@@ -23,7 +23,7 @@
   <a class="skip-link" href="#hoofdinhoud">Ga naar de hoofdinhoud</a>
 
   <a class="homepage-banner" href="index.html" aria-label="Diabetes Hasselt, home">
-    <picture><source media="(max-width: 44rem)" srcset="site/image/diabetes-hasselt-woordmerk-mobiel.svg"><img src="site/image/diabetes-hasselt-woordmerk.svg" alt="Diabetes Hasselt"></picture>
+    <picture><source media="(max-width: 44rem)" srcset="site/image/diabetes-hasselt-woordmerk-mobiel.svg" width="680" height="220"><img width="1764" height="340" src="site/image/diabetes-hasselt-woordmerk.svg" alt="Diabetes Hasselt"></picture>
   </a>
 
   <header class="site-header">
@@ -117,7 +117,7 @@
     <section class="section weekly-walk-spotlight-section" id="wekelijkse-wandeling" aria-labelledby="wekelijkse-wandeling-titel">
       <div class="section-inner">
         <div class="weekly-walk-spotlight">
-          <img src="site/image/wekelijkseWandeling.webp" alt="Wandelaars op een bospad in Kiewit" width="1024" height="768" loading="lazy">
+          <img src="site/image/wekelijkseWandeling-opt-960.webp" alt="Wandelaars op een bospad in Kiewit" width="1200" height="900" loading="lazy" decoding="async" srcset="site/image/wekelijkseWandeling-opt-480.webp 480w, site/image/wekelijkseWandeling-opt-960.webp 960w" sizes="(max-width: 44rem) calc(100vw - 4rem), 36rem">
           <div class="weekly-walk-spotlight-content">
             <div class="eyebrow">Iedere zondag samen op stap</div>
             <h2 id="wekelijkse-wandeling-titel">Wekelijkse wandeling in Kiewit</h2>
@@ -171,7 +171,7 @@
         <div class="video-panel" id="vereniging-in-beeld">
           <h2>Onze vereniging in beeld</h2>
           <div class="video-frame">
-            <video id="afdelingsvideo" controls preload="metadata" poster="site/video/Intro.png">
+            <video id="afdelingsvideo" controls preload="none" poster="site/video/Intro-opt-720.webp">
               <source src="site/video/Presentatie_DLML_stem_achtergrondmuziek.mp4" type="video/mp4">
               Uw browser ondersteunt deze video niet.
             </video>
@@ -346,6 +346,6 @@
   </footer>
 
   <script src="site/js/navigation.js?v=20260912-focus" defer></script>
-  <script src="site/js/main.js" defer></script>
+  <script src="site/js/main.js?v=20261129-accessibility" defer></script>
 </body>
 </html>

@@ -687,7 +687,8 @@ h3 { line-height: 1.25; }
 /* Stap 4B: compacte hoofdpagina en duidelijke hoofdnavigatie */
 .nav-list { gap: .18rem; }
 .nav-link, .submenu-toggle { font-size: .96rem; padding-inline: .72rem; }
-.home-hero { min-height: auto; }
+.home-hero {
+  --home-hero-image: url("../image/home-hero-activiteiten-opt-1280.webp"); min-height: auto; }
 .section-heading.compact { margin-bottom: 1.35rem; }
 .clock-section { padding-top: 2.5rem; }
 .clock-grid { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:1rem; }
@@ -1201,7 +1202,7 @@ h3 { line-height: 1.25; }
   overflow: hidden;
   background:
     linear-gradient(90deg, rgba(245, 250, 253, .92) 0%, rgba(255, 255, 255, .70) 34%, rgba(255, 255, 255, .18) 60%),
-    url("../image/home-hero-activiteiten.webp") center center / cover no-repeat;
+    var(--home-hero-image) center center / cover no-repeat;
   border-bottom: 1px solid var(--line);
 }
 
@@ -1254,7 +1255,7 @@ h3 { line-height: 1.25; }
   .home-hero {
     background:
       linear-gradient(90deg, rgba(245, 250, 253, .94) 0%, rgba(255, 255, 255, .78) 48%, rgba(255, 255, 255, .28) 100%),
-      url("../image/home-hero-activiteiten.webp") 68% center / cover no-repeat;
+      var(--home-hero-image) 68% center / cover no-repeat;
   }
 }
 
@@ -1283,7 +1284,7 @@ h3 { line-height: 1.25; }
   .home-hero {
     background:
       linear-gradient(180deg, rgba(245, 250, 253, .88) 0%, rgba(255, 255, 255, .70) 44%, rgba(255, 255, 255, .42) 100%),
-      url("../image/home-hero-activiteiten.webp") 72% center / cover no-repeat;
+      var(--home-hero-image) 72% center / cover no-repeat;
   }
 
   .hero-with-background {
@@ -1336,7 +1337,7 @@ h3 { line-height: 1.25; }
   position: relative;
   min-height: 34rem;
   overflow: hidden;
-  background-image: url("../image/home-hero-activiteiten.webp");
+  background-image: var(--home-hero-image);
   background-position: center center;
   background-size: cover;
   background-repeat: no-repeat;
@@ -5046,7 +5047,7 @@ body.theme-vzw {
   right: clamp(.35rem, 2vw, 1.35rem);
   width: clamp(7.5rem, 15vw, 11.5rem);
   aspect-ratio: 1177 / 759;
-  background: url("../image/nieuwe-vzw/beeldmerk-drie-figuren-transparant.png") center / contain no-repeat;
+  background: url("../image/nieuwe-vzw/beeldmerk-drie-figuren-transparant-opt-256.webp") center / contain no-repeat;
   opacity: .16;
   pointer-events: none;
 }
@@ -5688,5 +5689,12 @@ body.theme-vzw {
   .homepage-banner img[src$="diabetes-hasselt-woordmerk.svg"] {
     min-height: 6.7rem;
     padding: 1.35rem .25rem .15rem;
+  }
+}
+
+/* Kleinere bron voor de bestaande hero op gsm, met dezelfde compositie. */
+@media (max-width: 44rem) {
+  .home-hero {
+    --home-hero-image: url("../image/home-hero-activiteiten-opt-768.webp");
   }
 }

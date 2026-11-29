@@ -76,7 +76,7 @@ a:hover {
 
 .organization-bar {
   color: #ffffff;
-  background: var(--brand-blue);
+  background: var(--brand-blue-dark);
   border-bottom: 5px solid var(--brand-purple);
 }
 

@@ -53,18 +53,18 @@
     width: 100%; height:auto; 
     margin:0px 0px; padding:0px 0px;
     background-color: #663ab7; color:#ffffff; }
-    
+
   #top div {
     font-size: 100%; text-align:center;
     width:auto; height:auto;
     margin:0px 15px 0px 15px;  padding: 0px 0px 0px 0px; }
-    
+
     #top div:nth-child(1) { width: 100%; font-size:125%; padding: 10px 0px 2px 0px; }  
     #top div:nth-child(2) { width: 100%; font-size:125%; padding: 2px 0px 3px 0px; }  
     #top div:nth-child(3) { width: 100%; font-size:70%; padding: 2px 0px 3px 0px; }  
     #top div:nth-child(6) { width: 100%; height:1px;  }  
     #top div:nth-child(9) { width: 100%; height:30px;  }    
-    
+
   /*                                          */
 	#myForm {
     display:block; position:relative; 
@@ -87,7 +87,7 @@
       font-size:100%; font-weight:500; line-height: 1.2 ;
       margin: 0px 0px 1px 0px; color#333;
       padding: 20px 25px 0px 0px; }
-    
+
     input[type=text], input[type=radio], select { 
       display: inline-block; color#333; 
       font-size:100%; line-height:1.2 ; font-weight:500;
@@ -101,8 +101,8 @@
       font-size:125%; font-weight:500; line-height: 1;
       width:auto; height:auto; 
       padding: 8px 20px 8px 20px; margin:20px 2px 6px 2px;
-      background-color:#f2f2f2; color:#00e000; 
-      border: 1px #00e000 solid;
+      background-color:#f2f2f2; color:#197347;
+      border: 1px #197347 solid;
       border-radius: 5px;
       cursor: not-allowed; }     
       
@@ -126,12 +126,12 @@
       margin: 0 10px 0 0 ; padding:0px 0px 0px;
       font-style: normal; font-size:175%; 
       font-weight:700;  line-height:1;}
-    
+
      #opmerkingen { 
       font-size:100%; line-height:1.15; 
       width: 90%; max-width:90% ;  color#333;
       padding:5px 10px;  }    
-    
+
     #logo {
       display:block; float:right; 
       margin-right: 1px; margin-top: 5px; } 
@@ -140,7 +140,7 @@
      display:block; position:relative; 
      width:100% ; height:60px; 
      }
-    
+
     #bevestiging {
       display:none; position: absolute; z-index:98; 
 	    left:10%; right:10%; bottom:20px; color:#333; 
@@ -149,7 +149,7 @@
       margin:0 0; padding:0 0;
       background-color: #ffffff ;
       border:3px #333 solid; border-radius: 7px; }
-    
+
     #bevestigingTitel { 
       width:100%;  
       background-color:#333; color:#ffffff; 
@@ -161,14 +161,14 @@
       background-color:#ffff; color:#333; 
       text-align:left; 
       font-size:100%; line-height:1; }  
-    
+
     #btnClose { 
       display:inline-block; float:right; 
       width:auto; height:auto; 
       background-color:#ffff; color:#333; 
       padding:4px 28px; margin: 10px 20px 10px 10px ; 
       border-radius:3px; font-size:100%; }
-    
+
     #btnClose:hover { cursor: pointer; }
   </style>
    <link rel="canonical" href="https://fredje4711.github.io/diabetes-in-beweging-midden-limburg/fietstocht/">
@@ -323,7 +323,7 @@
                     
     // naam check asc code                   
     $('#naam').inputmask('Regex', { regex: "^[a-zA-Z0-9+-_ àäáâÂÀÄÁßçÇèéêëÈÉÊËïîÎÏôóòõöÖÔÒÓûùüÙÛÜ€Ãÿ\']+$" });
-    
+
     // voornaam check asc code               
     $('#voornaam').inputmask('Regex', { regex: "^[a-zA-Z0-9+-_ àäáâÂÀÄÁßçÇèéêëÈÉÊËïîÎÏôóòõöÖÔÒÓûùüÙÛÜ€Ãÿ\']+$" });
      
@@ -337,10 +337,10 @@
          
     //       email                          
     $('#mail').inputmask('Regex', { regex: "^[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,}$"  });
-    
+
     //      tel                            
     $('#tel').inputmask('Regex', { regex: "^[0-9()+][0-9()\.\: ]+$"  });   
-    
+
     //      tel    set formaat                          
     $('#tel').blur(function () {
       $.fn.setNewTelNr () ;
@@ -348,7 +348,7 @@
        
     //      aantal  fietsrs                         
     $('#aantal').inputmask('Regex', { regex: "^[0-9]+$"  });
-    
+
     //      aantal eten                           
     $('#aantaleten').inputmask('Regex', { regex: "^[0-9]+$"  });
                                
@@ -398,7 +398,7 @@
         $('#btnnotsubmit').css('display','block'); ; 
         }
       } 
-    
+
     //                                       
     $.fn.setNewTelNr = function () {
       var str = $('#tel').val(); var newTel = '';

@@ -395,7 +395,7 @@
 
       openButton.className = 'photo-album-open';
       openButton.type = 'button';
-      openButton.setAttribute('aria-label', `Bekijk fotoalbum ${album.title}`);
+      // De zichtbare datum, titel en albumknop vormen samen de toegankelijke naam.
       openButton.addEventListener('click', () => openPhotoAlbum(album));
 
       cover.className = 'photo-album-cover';
@@ -630,7 +630,7 @@
       coverLink.href = item.file;
       coverLink.target = '_blank';
       coverLink.rel = 'noopener';
-      coverLink.setAttribute('aria-label', `Open ${item.title}`);
+      coverLink.setAttribute('aria-label', `Open ${item.kind === 'pdf' ? 'PDF' : 'afbeelding'}: ${item.title}`);
 
       coverImage.src = item.cover;
       coverImage.alt = '';

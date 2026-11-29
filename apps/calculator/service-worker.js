@@ -1,4 +1,4 @@
-const CACHE_NAME = 'koolhydraten-calculator-beweging-v4';
+const CACHE_NAME = 'koolhydraten-calculator-hasselt-v5';
 const urlsToCache = [
     './',
     './index.html',
