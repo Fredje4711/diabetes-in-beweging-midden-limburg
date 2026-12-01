@@ -5700,8 +5700,8 @@ body.theme-vzw {
   }
 }
 
-/* Gsm: logo, leesbare merknaam en menuknop op één compacte kopregel. */
-@media (max-width: 44rem) {
+/* Gsm en tablet: logo, merknaam en menu samen in de gekleurde header. */
+@media (max-width: 68rem) {
   .mobile-header-banner {
     display: none;
   }
@@ -5796,5 +5796,46 @@ body.theme-vzw {
     max-height: calc(100vh - 6rem);
     max-height: calc(100dvh - 6rem);
     overflow-y: auto;
+  }
+}
+
+/* Tablet: ruimere merkregel; geen tweede witte balk onder de header. */
+@media (min-width: 44.001rem) and (max-width: 68rem) {
+  .site-header .header-inner {
+    min-height: 8rem;
+    padding: 1rem 1.25rem;
+    gap: 1.25rem;
+  }
+
+  .site-header .mobile-brand {
+    grid-template-columns: 5rem minmax(0, 1fr);
+    column-gap: 1rem;
+  }
+
+  .mobile-brand::before {
+    width: 5rem;
+    height: 5rem;
+  }
+
+  .site-header .mobile-brand span {
+    font-size: clamp(1.75rem, 3.5vw, 2.6rem);
+  }
+
+  .site-header .mobile-brand small {
+    font-size: 1.05rem;
+  }
+
+  .site-header .menu-toggle {
+    flex: 0 0 auto;
+    width: auto;
+    min-width: 2.75rem;
+    height: auto;
+    padding: .65rem .85rem;
+    color: var(--vzw-navy);
+  }
+
+  .site-header .site-nav {
+    max-height: calc(100vh - 9rem);
+    max-height: calc(100dvh - 9rem);
   }
 }
