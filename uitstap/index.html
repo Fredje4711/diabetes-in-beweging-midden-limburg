@@ -1,6 +1,8 @@
 <!DOCTYPE html>
 <html lang="nl">
  <head>
+  <!-- Testfase: geen formulierverzending of gegevensverkeer via scripts. -->
+  <meta http-equiv="Content-Security-Policy" content="form-action 'none'; connect-src 'none';">
   <title>Culturele uitstap | Diabetes Hasselt</title>
   <!--             titel website                 -->
   <!-- Favicon / Icoontjes (Zorg dat deze bestanden in de hoofdmap staan) -->
@@ -207,7 +209,12 @@
     </div>
    </div>
    <!-- -->
-   <form accept-charset="utf-8" action="https://www.dlml.be/uitstap/php4cultureleuitstap.php" id="myForm">
+   <form accept-charset="utf-8" id="myForm" method="post" onsubmit="return false;" aria-describedby="testformulier-melding">
+    <p id="testformulier-melding" style="padding: .8em; margin: .5em 0; border: 2px solid #00677f; background: #e6f5fa; color: #123047; line-height: 1.4;">
+     <strong>Testformulier — geen echte inschrijving.</strong><br>
+     Je kunt dit formulier uitproberen. Er worden geen ingevulde gegevens verzonden of opgeslagen en er wordt geen e-mail verstuurd. Je bent hiermee niet ingeschreven. Betaal niets op basis van dit voorbeeldformulier.
+    </p>
+    <noscript>De testknop werkt alleen met JavaScript. Verzenden is ook zonder JavaScript geblokkeerd.</noscript>
     <!-- -->
     <input id="titel" name="strTitel" type="hidden" value="Culturele utstap"/>
     <!-- -->
@@ -305,10 +312,10 @@
     </label>
     <!-- -->
     <button id="btnsubmit" type="button">
-     Inschrijven
+     Test inschrijving
     </button>
     <button id="btnnotsubmit" type="button">
-     Inschrijven
+     Test inschrijving
     </button>
     <div id="txtVerplicht">
      (*) velden zijn verplicht
@@ -316,7 +323,7 @@
     <div id="containerBevestiging">
      <div id="bevestiging">
       <div id="bevestigingTitel">
-       Bevestiging inschrijving
+       Testresultaat
       </div>
       <div id="bevestigingMsg">
       </div>
@@ -490,38 +497,16 @@
       });
       
     //     btnsubmit -     submit ok              
-    $('#btnsubmit').on('click', function () { 
-      $('#btnsubmit').css('display','none') ;
-      $('#btnnotsubmit').css('display','none') ;
-      $('#txtVerplicht').css('display','none');
-      $('#myForm  input:not([type="hidden"]), #Myform textarea').each( function () {
-        $(this).attr('readonly', 'readonly');  
-        });
-      
-      $.ajax({     
-          type: 'POST',
-          url: $('#myForm').attr('action'),
-          data: $('#myForm').serialize(),
-          success: function(response) {
-    	      $('#bevestigingTitel').html ( 'Bevestiging inschrijving');
-            $('#bevestigingMsg').html ( response ) ;
-            $('#bevestiging').css('display','block') ;
-            },
-      	  error:function(){
-            $('#bevestigingTitel').html( 'Inschrijving mislukt!') ;   
-            var errMsg = '&nbsp;<br>error 505: Sever not accessible<br>probeer later opnieuw' ;
-            $('#bevestigingMsg').html( errMsg ) ;
-       		  $('#bevestiging').css('display','block') ;
-            },
-         	complete: function () {
-            
-            }  
-          });   
-        });
+    $('#btnsubmit').on('click', function (event) {
+      event.preventDefault();
+      $('#bevestigingTitel').text('Test voltooid — niets verzonden');
+      $('#bevestigingMsg').text('Dit was een test. Er is niets verzonden en je bent niet ingeschreven. Er is geen e-mail verstuurd.');
+      $('#bevestiging').css('display', 'block');
+    });
 
     // btn  OK                  
     $('#btnClose').on('click', function () {
-      $('#bevestigingTitel').html ( 'Bevestiging inschrijving');
+      $('#bevestigingTitel').html ( 'Testresultaat');
       $('#bevestigingMsg').html ( '   ') ;
       $('#bevestiging').css('display','none') ; 
       $('#myForm  input:not([type="hidden"]), #Myform textarea').each( function () {
