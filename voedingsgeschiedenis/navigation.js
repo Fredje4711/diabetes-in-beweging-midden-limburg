@@ -49,7 +49,7 @@ if (moduleNavigation) {
 }
 
 if (currentYear) {
-  currentYear.textContent = String(new Date().getFullYear());
+  currentYear.textContent = String(Math.max(2027, new Date().getFullYear()));
 }
 
 if (backToTopButton) {

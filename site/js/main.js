@@ -1,6 +1,6 @@
 (() => {
   document.querySelectorAll('[data-current-year]').forEach((element) => {
-    element.textContent = new Date().getFullYear();
+    element.textContent = Math.max(2027, new Date().getFullYear());
   });
 
   /*
